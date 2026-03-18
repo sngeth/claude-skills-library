@@ -15,35 +15,34 @@ Skills are specialized knowledge modules that help AI agents perform specific ta
 
 ### 1. Library & API Reference
 
-**playwright-best-practices**
+**playwright-best-practices** ⭐
 - Robust selectors, waiting strategies, error handling
 - Anti-flake patterns for reliable automation
 - Helper scripts for session management, debugging
+- Full folder structure with scripts/, references/, assets/
 - [View skill →](./playwright-best-practices/)
 
 **react-hooks-guide**
-- When to use which hook
-- Dependency array gotchas
-- Custom hook patterns
-- Performance optimization
+- When to use which hook, dependency array gotchas
+- Custom hook patterns, performance optimization
+- Common mistakes with examples
 - [View skill →](./react-hooks-guide/)
 
-### 2. Code Quality & Review
+### 2. Product Verification
 
-**code-review-adversarial**
-- Spawn fresh-eyes agent to critique code
-- Multi-angle review (security, performance, correctness)
-- Find edge cases you missed
-- Iterative improvement until quality is high
-- [View skill →](./code-review-adversarial/)
+**api-test-driver**
+- Generate and run API test scenarios
+- Proper setup/teardown, comprehensive validation
+- Tests endpoints, handles auth, checks error cases
+- [View skill →](./api-test-driver/)
 
-### 3. CI/CD & Deployment
+### 3. Data Fetching & Analysis
 
-**github-actions-debugger**
-- Debug failed workflows systematically
-- Common issues & fixes (timeouts, caching, permissions)
-- Workflow optimization strategies
-- [View skill →](./github-actions-debugger/)
+**log-analyzer**
+- Parse logs, find error patterns, correlate events
+- Handles structured and unstructured logs
+- Anomaly detection, metrics extraction
+- [View skill →](./log-analyzer/)
 
 ### 4. Business Process & Automation
 
@@ -52,6 +51,39 @@ Skills are specialized knowledge modules that help AI agents perform specific ta
 - Includes: summary, testing notes, breaking changes
 - Consistent formatting across team
 - [View skill →](./pr-description-generator/)
+
+### 5. Code Scaffolding & Templates
+
+**api-endpoint-scaffold**
+- Generate API endpoints with validation, error handling, tests
+- Supports REST and GraphQL with customizable templates
+- OpenAPI documentation auto-generated
+- [View skill →](./api-endpoint-scaffold/)
+
+### 6. Code Quality & Review
+
+**code-review-adversarial**
+- Spawn fresh-eyes agent to critique code
+- Multi-angle review (security, performance, correctness)
+- Find edge cases you missed
+- Iterative improvement until quality is high
+- [View skill →](./code-review-adversarial/)
+
+### 7. CI/CD & Deployment
+
+**github-actions-debugger**
+- Debug failed workflows systematically
+- Common issues & fixes (timeouts, caching, permissions)
+- Workflow optimization strategies
+- [View skill →](./github-actions-debugger/)
+
+### 8. Runbooks
+
+**incident-response**
+- Systematic incident investigation workflow
+- Takes symptoms, runs investigation, produces report
+- Includes root cause analysis and remediation steps
+- [View skill →](./incident-response/)
 
 ## Installation
 

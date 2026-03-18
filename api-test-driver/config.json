@@ -1,0 +1,13 @@
+{
+  "base_url": "http://localhost:3000",
+  "timeout": 5000,
+  "retry_on_failure": false,
+  "max_retries": 3,
+  "parallel_tests": false,
+  "default_headers": {
+    "Content-Type": "application/json"
+  },
+  "test_data_dir": "./test-data",
+  "cleanup_on_failure": true,
+  "notes": "Set base_url to your test environment. Enable parallel_tests for faster execution."
+}
