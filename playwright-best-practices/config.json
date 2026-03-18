@@ -1,0 +1,9 @@
+{
+  "setup_complete": false,
+  "browser_path": null,
+  "default_timeout": 30000,
+  "headless": true,
+  "save_screenshots_on_failure": true,
+  "save_traces": false,
+  "notes": "Run 'node scripts/setup.js' to complete setup and install browsers"
+}

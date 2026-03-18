@@ -1,0 +1,9 @@
+{
+  "review_depth": "thorough",
+  "focus_areas": ["security", "performance", "correctness", "maintainability"],
+  "strictness": "medium",
+  "auto_fix": false,
+  "max_iterations": 3,
+  "output_format": "markdown",
+  "notes": "Adjust review_depth to 'quick' for faster reviews or 'exhaustive' for critical code"
+}
